@@ -1,0 +1,43 @@
+# dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# next.js
+/.next/
+/out/
+next-env.d.ts
+
+# production build
+/build
+
+# runtime data & generated project workspaces
+/data
+/workspaces
+
+# testing
+/coverage
+/test-results
+/playwright-report
+/tests-e2e/.artifacts
+/.playwright
+
+# drizzle generated (keep migrations, ignore meta cruft is fine to commit)
+# (we intentionally DO commit ./drizzle SQL migrations)
+
+# misc
+.DS_Store
+*.pem
+.vscode/*
+!.vscode/extensions.json
+
+# env — never commit real secrets
+.env
+.env*.local
+
+# logs
+*.log
+npm-debug.log*
+
+# typescript incremental build info
+*.tsbuildinfo

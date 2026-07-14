@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --surface: 17 17 20;
+  --panel: 28 28 34;
+  --ink: 237 237 240;
+  --muted: 150 150 162;
+  --accent: 124 154 255;
+}
+
+html,
+body {
+  background: rgb(var(--surface));
+  color: rgb(var(--ink));
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+a {
+  color: rgb(var(--accent));
+}
